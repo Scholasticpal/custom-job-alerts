@@ -12304,7 +12304,8 @@
         "8365198",
         "8406397",
         "8385281",
-        "8385240"
+        "8385240",
+        "8366991"
     ],
     "Cohesity": [],
     "Confluent": [
@@ -33119,7 +33120,23 @@
         "R369457-1",
         "R365542",
         "R369598",
-        "R369344"
+        "R369344",
+        "R369704",
+        "R368557",
+        "R369522",
+        "R369751-1",
+        "R369430-1",
+        "R366780",
+        "R369520",
+        "R369750",
+        "R369134",
+        "R369564",
+        "R369742",
+        "R349221-1",
+        "R369734-1",
+        "R369566",
+        "R369736",
+        "R369730"
     ],
     "Optiver": [],
     "Two Sigma": [],
@@ -41075,7 +41092,8 @@
         "R-10407603",
         "R-10407897",
         "R-10406952-1",
-        "R-10407887"
+        "R-10407887",
+        "R-10401609-1"
     ],
     "Franklin Templeton": [
         "Investment-Risk-Performance---Senior-Consultant_867207",
@@ -47761,7 +47779,8 @@
         "e1823ba3-a94c-410f-b064-217a1d71c866",
         "f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
         "f9818cd7-66b3-4d68-a354-868ea1ce976e",
-        "1f1ea997-283b-4d49-b25b-e8dbe2491938"
+        "1f1ea997-283b-4d49-b25b-e8dbe2491938",
+        "9d54a8e7-295c-4827-b1f4-aaeb5abb5476"
     ],
     "Anthropic": [
         "5101832008",
@@ -80770,7 +80789,8 @@
         "7c05d8d1-f288-404b-8142-1be372ae6354",
         "e0c52579-05a3-4a54-b960-258cf67eb81e",
         "82bd297a-9fc4-48f7-ac05-ea39e51c74d2",
-        "d24de9b2-35b6-456a-843e-a9e01d2facf2"
+        "d24de9b2-35b6-456a-843e-a9e01d2facf2",
+        "1f084b11-4176-487b-ad1a-6c9e5c258f3f"
     ],
     "Hugging Face": [],
     "Ramp": [
@@ -82121,7 +82141,8 @@
         "8393652",
         "8416482",
         "8413320",
-        "8415775"
+        "8415775",
+        "8427850"
     ],
     "Samsara": [
         "5747183",
@@ -88859,7 +88880,24 @@
         "People-Operations-Consultant_REF090780W-1",
         "Sr-Director--Commercial-Portfolio-Optimization_REF090547W",
         "Director--Visa-Destinations---Experiences_REF090149W",
-        "RFP-Manager_REF090685W"
+        "RFP-Manager_REF090685W",
+        "Implementation-Consultant_REF090702W",
+        "Data-Science-Graduate_REF086080W-1",
+        "Payroll-Analyst_REF090742W",
+        "Manager--People-Analytics---FTC_REF090748W",
+        "Director--Financial-Analysis_REF090895W",
+        "Pricing-Strategy-Manager_REF091057W",
+        "Senior-Data-Center-Engineer_REF090825W-1",
+        "Sr-Facilities-Shift-Engineer_REF090988W",
+        "R-1_REF090944W-1",
+        "Sr-Consultant--Client-Success_REF091051W",
+        "Manager_REF090843W",
+        "Senior-Manager--Client-Consulting---NGPO_REF088608W-1",
+        "Senior-Manager--Business-Development-Executive_REF090976W",
+        "Manager--Account-Executive_REF090974W",
+        "Senior-Product-Manager--Innovation--Asia-Pacific_REF090212W",
+        "Sr-Client-Consulting-Manager--Client-Consulting_REF090455W-1",
+        "Director--Value-Added-Services-Market-Leader--Thailand-_REF090619W-1"
     ],
     "Autodesk": [
         "XMLNAME-26WD98388-Client-Services-Specialist---Italian-and-French-Speaker_26WD98386-1",
