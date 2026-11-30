@@ -14206,7 +14206,8 @@
         "8417031",
         "8414208",
         "8414193",
-        "8405066"
+        "8405066",
+        "8404671"
     ],
     "MindTickle": [
         "885113ea-1bf0-4283-91d0-950c36f71394",
@@ -33136,7 +33137,9 @@
         "R369734-1",
         "R369566",
         "R369736",
-        "R369730"
+        "R369730",
+        "R369403",
+        "R368439"
     ],
     "Optiver": [],
     "Two Sigma": [],
@@ -67540,7 +67543,9 @@
         "R2027188",
         "R2027901",
         "R2027904",
-        "R2027204"
+        "R2027204",
+        "R2030413",
+        "R2030228"
     ],
     "Cisco": [
         "ASIC-DFT-Technical-Lead_2012466",
@@ -68053,7 +68058,16 @@
         "Camera-Hardware-Engineering-Technical-Lead_2029882",
         "Senior-ASIC-Design-Verification-Engineer_2026916",
         "Advanced-Packaging-Design-Engineer--Hybrid-_2031914",
-        "ASIC-DFT-DV-Engineer_2029785-1"
+        "ASIC-DFT-DV-Engineer_2029785-1",
+        "Senior-Software-Engineer--Shared-Components-Library-_2031883",
+        "Sr-Component-Engineer---Semiconductor-Devices_2011394-1",
+        "Hardware-Engineer--System-and-Board-Failure-Analysis_2031352",
+        "ASIC-Engineering-Technical-Leader_2030440",
+        "Sr-Software-Test-Engineer--Hardware-Diagnostics_2028162",
+        "Software-Test-Engineering-Technical-Lead---Hardware-Diagnostics_2028165",
+        "Sr-ASIC-Product-Design-Developer_2030954",
+        "Hardware-Design-Engineer_2031565",
+        "Software-Engineer--SRE---AI-_2031885"
     ],
     "Intel": [
         "R0283052",
@@ -77250,7 +77264,8 @@
         "R0000480638",
         "R0000480364-1",
         "R0000481588",
-        "R0000481612"
+        "R0000481612",
+        "R0000482152"
     ],
     "Zoom": [
         "R18188-1",
@@ -77833,7 +77848,10 @@
         "R19870-1",
         "R19869-1",
         "R19873-1",
-        "R19876"
+        "R19876",
+        "R19827-1",
+        "R19878-1",
+        "R19877-1"
     ],
     "Expedia": [
         "R-2_R-105040",
@@ -105009,7 +105027,8 @@
         "8415968",
         "8419787",
         "8420257",
-        "8418436"
+        "8418436",
+        "8418785"
     ],
     "Roku": [
         "8023364",
