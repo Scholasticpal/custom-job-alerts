@@ -35406,7 +35406,15 @@
         "Assistant-Vice-President---Senior-Business-Control-Specialist_26043831",
         "Assistant-Vice-President---Vice-President---AML-Refresh-operations_26043642",
         "Assistant-Vice-President---Vice-President--Country-Compliance-and-Operational-Risk-Manager--South-Korea_26043639",
-        "Vice-President---Global-Credit-Operations-Senior-Manager_26042110"
+        "Vice-President---Global-Credit-Operations-Senior-Manager_26042110",
+        "Assistant-Vice-President--Vice-President--Global-Financial-Crimes-Investigator_26030409",
+        "Assistant-Vice-President--Bank-Funding-Trader--The-CFO-Group_26037468-1",
+        "Assistant-Vice-President--Markets-Support-Analyst--Indonesia--Global-Markets-Operations_26044371",
+        "Officer--Markets-Support-Analyst--Trade-Processing---India--Global-Markets-Operations_26044541",
+        "Officer--Markets-Support-Analyst--India--Global-Markets-Operations_26044542",
+        "Associate-Vice-President--Hedge-Fund---Prime-Brokerage-Credit-Officer--Global-Markets-Credit--GMC---Hong-Kong_26044545-1",
+        "Assistant-Vice-President--Vice-President--Application-Control-Specialist--International-Technology--Global-Payments-Solutions-Technology_26044537",
+        "Vice-President--Information-Security-Officer--Southeast-Asia---Global-Information-Security_26044349-1"
     ],
     "BlackRock": [
         "R263666",
@@ -42862,7 +42870,14 @@
         "R-16127",
         "R-15574",
         "R-16198",
-        "R-16153-1"
+        "R-16153-1",
+        "R-15938-2",
+        "R-15202",
+        "R-16081",
+        "R-15472",
+        "R-15932",
+        "R-16163-1",
+        "R-16162"
     ],
     "PayPal": [
         "R0135744-1",
@@ -86033,7 +86048,9 @@
         "8384746",
         "8430190",
         "8442775",
-        "8414366"
+        "8414366",
+        "8450284",
+        "8450299"
     ],
     "Twitch": [
         "8334413002",
@@ -95321,7 +95338,23 @@
         "R000110001-1",
         "R000110038-1",
         "R000109728",
-        "R000109846"
+        "R000109846",
+        "R000110187",
+        "R000110148",
+        "R000110167",
+        "R000110132-1",
+        "R000110142",
+        "R000110139",
+        "R000110113",
+        "R000110147",
+        "R000110146",
+        "R000110026",
+        "R000110054",
+        "R000110143",
+        "R000110062",
+        "R000110140",
+        "R000110137",
+        "R000110141"
     ],
     "Kyndryl": [
         "R-61530",
