@@ -25765,7 +25765,15 @@
         "R-293572",
         "R-296089",
         "R-293737-1",
-        "R-295265"
+        "R-295265",
+        "R-296307",
+        "R-296300-1",
+        "R-295475",
+        "R-296010-1",
+        "R-296343",
+        "R-295153",
+        "R-295154",
+        "R-275588"
     ],
     "Walmart Global Tech": [
         "XMLNAME--IND--Data-Scientist-III_R-2422992",
@@ -35029,7 +35037,24 @@
         "Product-Manager_J-86030",
         "Strategic-Meeting-Account---Operations-Manager---Dedicated_J-86355",
         "Strategic-Meetings-Venue-Sourcing-Specialist---Dedicated_J-86364",
-        "Bilingual-French-Travel-Counselor_J-85987"
+        "Bilingual-French-Travel-Counselor_J-85987",
+        "Software-Development-Engineer-III_J-87069",
+        "Customer-Onboarding-Manager_J-86669-1",
+        "Practicante--de-Tecnologa_J-86671",
+        "Marketing-Operations-Manager_J-87059",
+        "HR-Business-Partner_J-86468",
+        "Senior-Program-Manager_J-85818",
+        "Senior-Product-Manager_J-86610",
+        "Senior-Commercial-Communications-Manager_J-86621",
+        "GBS-Finance-Transformation---Program-Manager_J-85773",
+        "MI-Support_J-85899",
+        "Strategic-Global-Account-Manager_J-84376-1",
+        "Travel-and-Expense-Specialist_J-86726",
+        "Practicante-Tcnico---Tecnlogo-Backoffice-Services_J-86655",
+        "Practicante-Tcnico---Tecnlogo-Backoffice-Services_J-86657",
+        "GSD-Tech-Specialist_J-86501",
+        "Direct-Account-Representative_J-86619",
+        "Meeting-Planner-con-Amadeus---Contrato-Temporal_J-85951"
     ],
     "Bank of America": [
         "Assistant-Vice-President--Regulatory-Reporting-Operations-Professional--NFRR---Global-Operations_26012092",
@@ -37145,7 +37170,16 @@
         "R267142",
         "R266776",
         "R267190",
-        "R267299"
+        "R267299",
+        "R267412-1",
+        "R267416",
+        "R267276",
+        "R267325",
+        "R267403",
+        "R267297",
+        "R267097",
+        "R267312",
+        "R267262"
     ],
     "Blackstone": [
         "International-Finance--Associate_42563-1",
@@ -38828,7 +38862,8 @@
         "R33707-1",
         "R33876",
         "R33801",
-        "R33678"
+        "R33678",
+        "R34063"
     ],
     "Fiserv": [
         "R-10392824",
@@ -41575,7 +41610,15 @@
         "R-10407850",
         "R-10407571",
         "R-10407591",
-        "R-10408172"
+        "R-10408172",
+        "R-10408192",
+        "R-10405104",
+        "R-10407593",
+        "R-10407298",
+        "R-10407175",
+        "R-10408227",
+        "R-10407845",
+        "R-10407809"
     ],
     "Franklin Templeton": [
         "Investment-Risk-Performance---Senior-Consultant_867207",
@@ -59453,7 +59496,8 @@
         "R173687",
         "R-3_R173673",
         "R173790",
-        "R173769"
+        "R173769",
+        "R173872"
     ],
     "Workday": [
         "R-0106509-1",
@@ -69026,7 +69070,17 @@
         "Software-Test-Engineering-Technical-Lead---Hardware-Diagnostics_2028165",
         "Sr-ASIC-Product-Design-Developer_2030954",
         "Hardware-Design-Engineer_2031565",
-        "Software-Engineer--SRE---AI-_2031885"
+        "Software-Engineer--SRE---AI-_2031885",
+        "Lead-Backend-Engineer--AI-Defense--Hybrid-_2032802",
+        "Hardware-Systems-Engineering-Technical-Leader_2031077",
+        "Hardware-Engineer_2027726",
+        "Hardware--Power--Engineering-Technical-Leader_2032353",
+        "Physical-Design-CAD---Methodology-Engineer_2032616",
+        "Component-Engineering-Technical-Leader_2024664",
+        "Mechanical-Engineering-Technical-Leader_2032028",
+        "ASIC-DFT-Technical-Leader--MBIST_2032862",
+        "ASIC-Design-Verification-Engineer--Technical-Leader_2016782",
+        "ASIC-Development-Technical-Leader_2030952-1"
     ],
     "Intel": [
         "R0283052",
