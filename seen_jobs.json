@@ -2614,7 +2614,8 @@
         "8248499",
         "8144172",
         "8477185",
-        "8474306"
+        "8474306",
+        "8240576"
     ],
     "Figma": [
         "5426468004",
@@ -18688,7 +18689,10 @@
         "8469228",
         "8417806",
         "8437959",
-        "8470840"
+        "8470840",
+        "8476922",
+        "8476926",
+        "8476924"
     ],
     "Dropbox": [
         "7646405",
@@ -34093,7 +34097,9 @@
         "R370049",
         "R370037",
         "R371810",
-        "R369926"
+        "R369926",
+        "R-2027-INTERN--TECHNICAL-SUPPORT_JR369932",
+        "R369576"
     ],
     "Optiver": [],
     "Two Sigma": [],
@@ -38741,7 +38747,10 @@
         "R7677-1",
         "R7905",
         "R7924",
-        "R7910"
+        "R7910",
+        "R7939-1",
+        "R7940-1",
+        "R7776"
     ],
     "CME Group": [
         "Pricing-12-month-Intern_34319",
@@ -39003,7 +39012,9 @@
         "Site-Reliability-Engineer-III_35081-1",
         "Director--Blockchain-Security-Architecture---Digital-Asset-Risk_34896",
         "Financial-Crime-and-Sanctions-Compliance--Analyst_35079",
-        "Director---Equity-Products_35082"
+        "Director---Equity-Products_35082",
+        "Applied-AI-Research-Internship---Year-Round_35121",
+        "R-2027_35089"
     ],
     "FactSet": [
         "R32107-1",
@@ -51102,7 +51113,9 @@
         "5504455008",
         "5508322008",
         "5486491008",
-        "5505998008"
+        "5505998008",
+        "5506847008",
+        "5506867008"
     ],
     "Coinbase": [
         "7559052",
@@ -70522,7 +70535,9 @@
         "R0289008",
         "R0289475",
         "R0289642",
-        "R0289882"
+        "R0289882",
+        "R0289870",
+        "R0288996"
     ],
     "Target": [
         "R0000436219",
@@ -79486,7 +79501,19 @@
         "R0000482691",
         "R0000482756",
         "R0000482687",
-        "R0000482741"
+        "R0000482741",
+        "R0000482747",
+        "R0000482733-1",
+        "R0000482689",
+        "R0000482742",
+        "R0000482731",
+        "R0000482704",
+        "R0000482702",
+        "R0000482714-1",
+        "R0000482695",
+        "R0000482693-1",
+        "R0000482754",
+        "R0000482722"
     ],
     "Zoom": [
         "R18188-1",
@@ -80077,7 +80104,12 @@
         "R19881",
         "R19883",
         "R19882-1",
-        "R19880-1"
+        "R19880-1",
+        "R19884-1",
+        "R19893-1",
+        "R19890-1",
+        "R19888-2",
+        "R19885-1"
     ],
     "Expedia": [
         "R-2_R-105040",
@@ -83139,7 +83171,9 @@
         "192ca4e9-bab0-4dc3-bee0-672797ba78d4",
         "f483b800-eff5-4f3f-a4e2-3d344b972a29",
         "fcafe9b8-f83a-4412-8b37-f687d74461e5",
-        "0bc4957d-5504-417f-89d3-65cd3c843ac1"
+        "0bc4957d-5504-417f-89d3-65cd3c843ac1",
+        "04bc8710-3c77-4190-b757-d5e04d4f601a",
+        "6e49d40c-c789-40cf-9032-9a9db986feeb"
     ],
     "Hugging Face": [],
     "Ramp": [
@@ -91395,7 +91429,24 @@
         "Manager--Account-Executive_REF090974W",
         "Senior-Product-Manager--Innovation--Asia-Pacific_REF090212W",
         "Sr-Client-Consulting-Manager--Client-Consulting_REF090455W-1",
-        "Director--Value-Added-Services-Market-Leader--Thailand-_REF090619W-1"
+        "Director--Value-Added-Services-Market-Leader--Thailand-_REF090619W-1",
+        "Data-Engineer_REF091478W",
+        "Vice-President--NA--VCA---Merchant--Fintech---Digital-Partners_REF091498W",
+        "Analyst--Visa-Direct-Sales_REF091340W",
+        "Analyst--Technical-Solutions_REF091628W",
+        "Manager--Design_REF091546W-1",
+        "Director--Enterprise-Data-Products---Analytics_REF091240W",
+        "Pricing-Analyst---Global-Interchange-Compliance_REF091502W",
+        "Analyst--Visa-Consulting-and-Analytics_REF091344W",
+        "Consultant--Talent-Acquisition_REF091497W",
+        "Software-Engineer---Sr-Consultant-level--10---13-years-of-exp-in-Python--strong-GenAI-solution-development--Azure-OpenAI--Azure-AI-Foundry--Azure-AI-Search-_REF091451W-1",
+        "Associate-Infrastructure-Engineer_REF090998W",
+        "Director--Digital-Sales-Market-Development_REF090589W",
+        "Senior-Manager--Specialist-Client-Success-Management_REF091408W",
+        "Implementation-Consultant_REF091470W",
+        "Senior-Business-Development-Manager--Commercial---Private-Banks_REF091609W",
+        "Senior-Business-Development-Manager--Large-Banking-Groups_REF091608W",
+        "Sr-Marketing-Manager_REF091542W"
     ],
     "Autodesk": [
         "XMLNAME-26WD98388-Client-Services-Specialist---Italian-and-French-Speaker_26WD98386-1",
@@ -96747,7 +96798,21 @@
         "R000110062",
         "R000110140",
         "R000110137",
-        "R000110141"
+        "R000110141",
+        "R000110282",
+        "R000110288-1",
+        "R000110274",
+        "R000110206",
+        "R000109669",
+        "R000110116-1",
+        "R000110098-2",
+        "R000110247",
+        "R000110197",
+        "R000110040",
+        "R000110064",
+        "R000110152",
+        "R000110136",
+        "R000110138-1"
     ],
     "Kyndryl": [
         "R-61530",
@@ -100142,7 +100207,18 @@
         "R-58646-1",
         "R-72038-1",
         "R-71941-1",
-        "R-71614-1"
+        "R-71614-1",
+        "R-69629",
+        "R-72606",
+        "R-71841",
+        "R-71524",
+        "R-72065-1",
+        "R-72059-1",
+        "R-69801-2",
+        "R-71575-1",
+        "R-73528",
+        "R-71513-1",
+        "R-70306"
     ],
     "Chime": [
         "8391630002",
