@@ -64932,7 +64932,8 @@
         "R29713",
         "R30290",
         "R30905",
-        "R31028"
+        "R31028",
+        "R-2027-_R30580"
     ],
     "NVIDIA": [
         "R2011617-1",
@@ -71001,7 +71002,10 @@
         "R2031690",
         "R2031597",
         "R2031275",
-        "R2032151"
+        "R2032151",
+        "R2032064",
+        "R2022365",
+        "R2030432"
     ],
     "Cisco": [
         "ASIC-DFT-Technical-Lead_2012466",
@@ -71561,7 +71565,10 @@
         "Strategy---Planning-Manager_2033406",
         "Test-Development-Engineer---OEMCM-EBT_2031503-1",
         "Software-Engineer---Webex-Native-Client_2032220-1",
-        "Mechanical-Product-Engineer_2016655"
+        "Mechanical-Product-Engineer_2016655",
+        "ASIC-Technical-Lead--STA_2034739",
+        "ASIC-Engineering-Technical-Leader_2034852",
+        "ASIC-Engineering-Technical-Leader_2034851"
     ],
     "Intel": [
         "R0283052",
