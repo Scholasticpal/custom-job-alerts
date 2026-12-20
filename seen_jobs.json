@@ -9077,7 +9077,8 @@
         "8497092",
         "8501993",
         "8502065",
-        "8502033"
+        "8502033",
+        "8505589"
     ],
     "Tower Research Capital": [
         "6962672",
@@ -13018,7 +13019,8 @@
         "8398407",
         "8187334",
         "8490061",
-        "8394140"
+        "8394140",
+        "8500149"
     ],
     "Cohesity": [],
     "Confluent": [
@@ -26679,7 +26681,9 @@
         "R-296621-1",
         "R-296550",
         "R-296297",
-        "R-294849"
+        "R-294849",
+        "R-296183",
+        "R-294707"
     ],
     "Walmart Global Tech": [
         "XMLNAME--IND--Data-Scientist-III_R-2422992",
@@ -36280,7 +36284,17 @@
         "Travel-Experience-Counselor-I_J-85633",
         "Global-Account-Manager--Remote-_J-86863",
         "Business-Intelligence-Data-Analyst_J-86626",
-        "Marketing-Orchestration-Support_J-86875-1"
+        "Marketing-Orchestration-Support_J-86875-1",
+        "Pharma-Event-Venue-Sourcer_J-86575",
+        "Manager---Revenue-Recognition_J-85859",
+        "Human-Ressources-Business-Partner_J-87173",
+        "Junior-Engineer_J-86882",
+        "Travel-Counselor--Visa-_J-85815",
+        "Travel-Counselor_J-87388-1",
+        "Client-General-Manager_J-86330",
+        "Senior-Travel--Counselor_J-87387",
+        "Salesforce-Engineer-I_J-87073",
+        "Travel-Consultant---Galileo-GDS_J-87119"
     ],
     "Bank of America": [
         "Assistant-Vice-President--Regulatory-Reporting-Operations-Professional--NFRR---Global-Operations_26012092",
@@ -36691,7 +36705,13 @@
         "Assistant-Vice-President-Vice-President-Software-Engineer_26045564-1",
         "Trade-Finance-Operations-Officer---Client-Service--Seoul_26045558",
         "Assistant-Vice-President--Vice-President--Global-Financial-Crimes-Investigator_26044995",
-        "VP-AVP--Threat-Management---Malware-Defense--Weekend-Coverage---Global-Information-Security--Sydney_26046229-1"
+        "VP-AVP--Threat-Management---Malware-Defense--Weekend-Coverage---Global-Information-Security--Sydney_26046229-1",
+        "AVP-VP--Global-Financial-Crimes-Investigator_26040599",
+        "VP-AVP--Threat-Management--Application-Monitoring---Response--Global-Information-Security--Sydney_26046230-2",
+        "Assistant-Vice-President--Security-Detection---Response--Global-Information-Security--Sydney_26046639",
+        "Assistant-Vice-President--Security-Detection---Response--Global-Information-Security--Sydney_26046638",
+        "Assistant-Vice-President--Security-Detection---Response--Global-Information-Security--Sydney_26046637",
+        "Vice-President--Australia-Fulfillment-Team-Lead--Global-Merchant---Treasury-Operations--Sydney_26046636"
     ],
     "BlackRock": [
         "R263666",
@@ -38471,7 +38491,13 @@
         "R267498-1",
         "R266727",
         "R267540",
-        "R267275"
+        "R267275",
+        "R267600-1",
+        "R267390",
+        "R267652",
+        "R267585",
+        "R266833",
+        "R267590"
     ],
     "Blackstone": [
         "International-Finance--Associate_42563-1",
@@ -39499,7 +39525,14 @@
         "R7880",
         "R7919",
         "R7917",
-        "R7579-1"
+        "R7579-1",
+        "R7576",
+        "R7978",
+        "R7962",
+        "R7915",
+        "R7877",
+        "R7972",
+        "R7625"
     ],
     "CME Group": [
         "Pricing-12-month-Intern_34319",
@@ -39765,7 +39798,11 @@
         "Applied-AI-Research-Internship---Year-Round_35121",
         "R-2027_35089",
         "Senior-Cyber-Threat-Intelligence-Analyst--Strategic-_35125",
-        "Manager--Data-Sales---Strategic-Accounts_35120-1"
+        "Manager--Data-Sales---Strategic-Accounts_35120-1",
+        "Staff-Software-Engineer--c---_35144-1",
+        "Manager--Cyber-Defense-Resiliency_35139-1",
+        "Cyber-Defense-Analyst-I_35073",
+        "Cyber-Defense-Monitoring-Engineer---Automation---AI_35102"
     ],
     "FactSet": [
         "R32107-1",
@@ -44361,7 +44398,18 @@
         "R-15750-1",
         "R-16285",
         "R-16253",
-        "R-16250"
+        "R-16250",
+        "R-16347-1",
+        "R-16341-1",
+        "R-16069-1",
+        "R-16399",
+        "R-16223",
+        "R-15616",
+        "R-16118",
+        "R-16150",
+        "R-16392",
+        "R-16269",
+        "R-16293"
     ],
     "PayPal": [
         "R0135744-1",
