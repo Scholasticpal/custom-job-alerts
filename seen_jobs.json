@@ -9112,7 +9112,9 @@
         "8506861",
         "8502470",
         "8506464",
-        "8507536"
+        "8507536",
+        "8501658",
+        "8501266"
     ],
     "Tower Research Capital": [
         "6962672",
@@ -13060,7 +13062,8 @@
         "8402920",
         "8506566",
         "8499028",
-        "8501230"
+        "8501230",
+        "8488852"
     ],
     "Cohesity": [],
     "Confluent": [
@@ -15129,7 +15132,9 @@
         "8471711",
         "8497560",
         "8495252",
-        "8494821"
+        "8494821",
+        "8456893",
+        "8476153"
     ],
     "MindTickle": [
         "885113ea-1bf0-4283-91d0-950c36f71394",
@@ -34843,7 +34848,10 @@
         "R369641",
         "R277567",
         "R366146",
-        "R373393-2"
+        "R373393-2",
+        "R371615",
+        "R373421",
+        "R373378"
     ],
     "Optiver": [],
     "Two Sigma": [],
@@ -35057,7 +35065,8 @@
         "8437001",
         "8414512",
         "8497519",
-        "8499282"
+        "8499282",
+        "8505849"
     ],
     "PayU": [],
     "American Express": [
@@ -36373,7 +36382,8 @@
         "Travel-Experience-Counselor-III_J-82113",
         "Travel-Consultant-Sr-Travel-Consultant_J-87180",
         "Global-Account-Manager_J-86512",
-        "Full-Stack-Developer_J-87326"
+        "Full-Stack-Developer_J-87326",
+        "Travel-Experience-Counselor-II_J-87583"
     ],
     "Bank of America": [
         "Assistant-Vice-President--Regulatory-Reporting-Operations-Professional--NFRR---Global-Operations_26012092",
@@ -36790,7 +36800,9 @@
         "Assistant-Vice-President--Security-Detection---Response--Global-Information-Security--Sydney_26046639",
         "Assistant-Vice-President--Security-Detection---Response--Global-Information-Security--Sydney_26046638",
         "Assistant-Vice-President--Security-Detection---Response--Global-Information-Security--Sydney_26046637",
-        "Vice-President--Australia-Fulfillment-Team-Lead--Global-Merchant---Treasury-Operations--Sydney_26046636"
+        "Vice-President--Australia-Fulfillment-Team-Lead--Global-Merchant---Treasury-Operations--Sydney_26046636",
+        "Assistant-Vice-President--APAC-Anti-Money-Laundering--AML--Beneficial-Ownership-Management-Information-System--BOMIS--Consultation_26046105",
+        "Operations-Analyst---Global-Payment-Operations_26045741"
     ],
     "BlackRock": [
         "R263666",
@@ -40370,7 +40382,8 @@
         "R33536",
         "R34185",
         "R34064",
-        "R34201"
+        "R34201",
+        "R34231"
     ],
     "Fiserv": [
         "R-10392824",
@@ -50247,7 +50260,9 @@
         "efd1ae4b-baf8-4956-8e1b-3d4157371b98",
         "0caa7bd9-94f8-4d42-bc63-16b3059ad306",
         "c819f25d-cba3-4568-bfbf-570cf4ed5256",
-        "88782cf7-0f8e-4d43-b90f-23d919d1749a"
+        "88782cf7-0f8e-4d43-b90f-23d919d1749a",
+        "ed5d4832-dced-4293-b9aa-1c2e0a543728",
+        "071802bc-4af9-467b-8c64-b111db58eb12"
     ],
     "Anthropic": [
         "5101832008",
@@ -52277,7 +52292,13 @@
         "5468890008",
         "5515831008",
         "5515838008",
-        "5515221008"
+        "5515221008",
+        "5517744008",
+        "5517700008",
+        "5515849008",
+        "5513336008",
+        "5515416008",
+        "5515865008"
     ],
     "Coinbase": [
         "7559052",
@@ -53025,7 +53046,8 @@
         "8499597",
         "8485330",
         "8501912",
-        "8502459"
+        "8502459",
+        "8508296"
     ],
     "Discord": [
         "8289766002",
@@ -53264,7 +53286,8 @@
         "8970856002",
         "8979792002",
         "8974495002",
-        "8987422002"
+        "8987422002",
+        "8979876002"
     ],
     "Reddit": [
         "7011741",
@@ -54381,7 +54404,9 @@
         "18af969b-f135-4609-a932-1383cdc75774",
         "9c657032-41df-4799-99e6-28c8da06d5cb",
         "9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
-        "52fd9d0c-053f-4944-9a0d-edb699c58555"
+        "52fd9d0c-053f-4944-9a0d-edb699c58555",
+        "a944b470-18fc-4f78-985e-b1160d4cb882",
+        "9707e41b-35f5-4262-8fbc-ea3d0cce715f"
     ],
     "Plaid": [
         "02569523-bd54-4f1f-b88e-38beef2f824d",
@@ -56268,7 +56293,8 @@
         "8495265",
         "8502577",
         "8506828",
-        "8382041"
+        "8382041",
+        "8508235"
     ],
     "Vercel": [
         "5624231004",
@@ -58102,7 +58128,8 @@
         "8500534",
         "8306655",
         "8415811",
-        "8484154"
+        "8484154",
+        "8431398"
     ],
     "Datadog": [
         "7194969",
@@ -59459,7 +59486,8 @@
         "8496703",
         "8498418",
         "8498663",
-        "8487889"
+        "8487889",
+        "8444707"
     ],
     "Elastic": [
         "7505982",
@@ -89228,7 +89256,9 @@
         "8474621",
         "8495523",
         "8477738",
-        "8470928"
+        "8470928",
+        "8470510",
+        "8474066"
     ],
     "Twitch": [
         "8334413002",
@@ -107191,7 +107221,8 @@
         "8506659",
         "8506657",
         "8406780",
-        "8501853"
+        "8501853",
+        "8447674"
     ],
     "Propel": [],
     "Canva": [],
@@ -110131,7 +110162,9 @@
         "8505713",
         "8472789",
         "8505658",
-        "8500034"
+        "8500034",
+        "8189960",
+        "8508307"
     ],
     "Roku": [
         "8023364",
