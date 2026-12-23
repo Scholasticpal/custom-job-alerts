@@ -2680,7 +2680,8 @@
         "8505825",
         "8486944",
         "8498676",
-        "8506653"
+        "8506653",
+        "8348606"
     ],
     "Figma": [
         "5426468004",
@@ -5523,7 +5524,8 @@
         "4751749005",
         "4765352005",
         "4764687005",
-        "4765710005"
+        "4765710005",
+        "4764692005"
     ],
     "Rippling": [],
     "Slice": [
@@ -9132,7 +9134,11 @@
         "8501266",
         "8507404",
         "8507143",
-        "8507363"
+        "8507363",
+        "8510955",
+        "8510573",
+        "8510575",
+        "8510957"
     ],
     "Tower Research Capital": [
         "6962672",
@@ -12156,7 +12162,10 @@
         "8996166002",
         "8995208002",
         "8994323002",
-        "8927380002"
+        "8927380002",
+        "8874900002",
+        "8998190002",
+        "8998188002"
     ],
     "Rubrik": [
         "7310036",
@@ -15170,7 +15179,8 @@
         "8506859",
         "8506881",
         "8498826",
-        "8510090"
+        "8510090",
+        "8484836"
     ],
     "MindTickle": [
         "885113ea-1bf0-4283-91d0-950c36f71394",
@@ -16924,7 +16934,10 @@
         "8508762",
         "8509730",
         "8505642",
-        "8505872"
+        "8505872",
+        "8510559",
+        "8511076",
+        "8500293"
     ],
     "DoorDash": [
         "7927511",
@@ -20214,7 +20227,8 @@
         "50cc1796-0481-4067-a569-239298e67907",
         "53005159-4003-4df0-b8ae-9b4455eaf41f",
         "e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
-        "304e4b71-20d4-4dc1-ada3-42704198be95"
+        "304e4b71-20d4-4dc1-ada3-42704198be95",
+        "9205b29b-1f94-46b9-93b9-585cb0aebcd9"
     ],
     "Dream11": [
         "bd9126af-3a50-4f49-967b-f33ad4220cbd",
@@ -34926,7 +34940,11 @@
         "R372429",
         "R372565-1",
         "R364153",
-        "R373209"
+        "R373209",
+        "R371774",
+        "R372327",
+        "R372520",
+        "R371844"
     ],
     "Optiver": [],
     "Two Sigma": [],
@@ -36458,7 +36476,14 @@
         "Travel-Consultant-Sr-Travel-Consultant_J-87180",
         "Global-Account-Manager_J-86512",
         "Full-Stack-Developer_J-87326",
-        "Travel-Experience-Counselor-II_J-87583"
+        "Travel-Experience-Counselor-II_J-87583",
+        "Lead-Travel-Consultant_J-87330-1",
+        "Strategic-Sourcing-Specialist_J-87121",
+        "Summer-Intern---Strategic-Sourcing_J-87118",
+        "Senior-Manager--Customer-Insights_J-86870",
+        "Sourcing-Manager_J-86974-1",
+        "Product-Support-Analyst_J-85828",
+        "Product-Manager_J-86396"
     ],
     "Bank of America": [
         "Assistant-Vice-President--Regulatory-Reporting-Operations-Professional--NFRR---Global-Operations_26012092",
@@ -36878,7 +36903,9 @@
         "Vice-President--Australia-Fulfillment-Team-Lead--Global-Merchant---Treasury-Operations--Sydney_26046636",
         "Assistant-Vice-President--APAC-Anti-Money-Laundering--AML--Beneficial-Ownership-Management-Information-System--BOMIS--Consultation_26046105",
         "Operations-Analyst---Global-Payment-Operations_26045741",
-        "Vice-President--Treasury-Sales-Officer--FI--NBFIs-and-GCC--North-India-coverage---Global-Payments-Solutions--Delhi--India_26046985"
+        "Vice-President--Treasury-Sales-Officer--FI--NBFIs-and-GCC--North-India-coverage---Global-Payments-Solutions--Delhi--India_26046985",
+        "Assistant--Vice-President-Operations-Manager--Trade-Finance-Services_26046986",
+        "Associate--Treasury-Sales---Financial-Institutions-Group--FIG---Global-Payments-Solutions--Australia--Sydney-_26047095"
     ],
     "BlackRock": [
         "R263666",
@@ -38664,7 +38691,20 @@
         "R267652",
         "R267585",
         "R266833",
-        "R267590"
+        "R267590",
+        "R267594",
+        "R267596",
+        "R267595",
+        "R267509",
+        "R267415-1",
+        "R267635",
+        "R267637",
+        "R266882",
+        "R267666",
+        "R267316",
+        "R267510",
+        "R267579-1",
+        "R267483"
     ],
     "Blackstone": [
         "International-Finance--Associate_42563-1",
@@ -39093,7 +39133,9 @@
         "Blackstone-Credit---Insurance--ABF-Associate_46533-1",
         "VP--Due-Diligence-Lead_46907-1",
         "VP-Principal--Institutional-Client-Solutions--ICS----Product-Specialist--Infrastructure--London_46873",
-        "Blackstone-Credit---Insurance--BXCI----Analyst_46895"
+        "Blackstone-Credit---Insurance--BXCI----Analyst_46895",
+        "Blackstone-Infrastructure-Partners---Institutional-Client-Solutions--ICS----Product-Specialist---Analyst_47011-1",
+        "Blackstone-Credit---Insurance---Chief-Investment-Office--Portfolio-Management--Associate_47010"
     ],
     "Capital Group": [
         "R6549",
@@ -39977,7 +40019,10 @@
         "Data-Center--Infrastructure-Engineer-III_35124",
         "Quant-Risk-Development-Intern_35160",
         "Site-Reliability-Engineer-III_35156-1",
-        "Staff-Software-Engineer_35154-1"
+        "Staff-Software-Engineer_35154-1",
+        "Network-Operations-Engineer-III_35146-1",
+        "Market-Surveillance-Analyst---NY--Hybrid-_35129",
+        "Post-Trade-Services---Risk-Associate_35148"
     ],
     "FactSet": [
         "R32107-1",
@@ -50360,7 +50405,8 @@
         "44bea54b-dcf0-4176-85c6-29e739c711f3",
         "d283d659-3317-4e8a-9042-19ec4c9fe126",
         "e790b9d0-4ce3-4d99-9070-a93a40a8cd72",
-        "0c82062e-e8d5-44dd-9a32-926b05e437d3"
+        "0c82062e-e8d5-44dd-9a32-926b05e437d3",
+        "a419f833-613c-4530-9c34-bcd578cd27c3"
     ],
     "Anthropic": [
         "5101832008",
@@ -52408,7 +52454,8 @@
         "5518018008",
         "5518008008",
         "5518016008",
-        "5518005008"
+        "5518005008",
+        "5518785008"
     ],
     "Coinbase": [
         "7559052",
@@ -58262,7 +58309,8 @@
         "8306658",
         "8446166",
         "8446170",
-        "8432479"
+        "8432479",
+        "8500971"
     ],
     "Datadog": [
         "7194969",
@@ -61654,7 +61702,8 @@
         "8221780",
         "8418067",
         "8464829",
-        "8414889"
+        "8414889",
+        "7895699"
     ],
     "Coursera": [
         "5839408004",
@@ -83372,7 +83421,8 @@
         "R-111982",
         "R-111980-1",
         "R-112237",
-        "R-111496"
+        "R-111496",
+        "R-112245"
     ],
     "Sprinklr": [
         "Associate-Product-Manager_112928-JOB",
@@ -86477,7 +86527,8 @@
         "8494508",
         "8450762",
         "8508231",
-        "8509000"
+        "8509000",
+        "8511103"
     ],
     "Samsara": [
         "5747183",
@@ -87620,7 +87671,8 @@
         "7554864",
         "7536651",
         "8507530",
-        "8507532"
+        "8507532",
+        "8438515"
     ],
     "Palantir": [
         "a543d82a-a089-4b1c-afd1-4f30d3d8ee23",
@@ -88364,7 +88416,8 @@
         "4733618006",
         "4729604006",
         "4734736006",
-        "4728475006"
+        "4728475006",
+        "4738126006"
     ],
     "Duolingo": [
         "8455252002",
@@ -89423,7 +89476,8 @@
         "8470510",
         "8474066",
         "8473816",
-        "8499452"
+        "8499452",
+        "8505947"
     ],
     "Twitch": [
         "8334413002",
@@ -102528,7 +102582,8 @@
         "8993859002",
         "8996193002",
         "8996382002",
-        "8997410002"
+        "8997410002",
+        "8662237002"
     ],
     "FalconX": [
         "4677684005",
@@ -102771,7 +102826,8 @@
         "4735161006",
         "4735162006",
         "4735330006",
-        "4674379006"
+        "4674379006",
+        "4733022006"
     ],
     "Addepar": [
         "8594217002",
@@ -105734,7 +105790,14 @@
         "8233064003",
         "8233071003",
         "8241518003",
-        "8241560003"
+        "8241560003",
+        "8242293003",
+        "8242301003",
+        "8242296003",
+        "8242295003",
+        "8242294003",
+        "8242292003",
+        "8242297003"
     ],
     "Toast": [
         "8031372",
@@ -110404,7 +110467,15 @@
         "8505835",
         "8508628",
         "8510497",
-        "8510517"
+        "8510517",
+        "8510399",
+        "8510507",
+        "8505821",
+        "8505722",
+        "8508462",
+        "8508343",
+        "8505850",
+        "8510501"
     ],
     "Roku": [
         "8023364",
