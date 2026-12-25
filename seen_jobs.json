@@ -36574,7 +36574,8 @@
         "Senior-Manager--Customer-Insights_J-86870",
         "Sourcing-Manager_J-86974-1",
         "Product-Support-Analyst_J-85828",
-        "Product-Manager_J-86396"
+        "Product-Manager_J-86396",
+        "Software-Engineer_J-87115-1"
     ],
     "Bank of America": [
         "Assistant-Vice-President--Regulatory-Reporting-Operations-Professional--NFRR---Global-Operations_26012092",
@@ -71654,7 +71655,15 @@
         "R2022365",
         "R2030432",
         "R2032050",
-        "R2031794"
+        "R2031794",
+        "R2032141-1",
+        "R2032198",
+        "R2030465",
+        "R2032317",
+        "R2031953",
+        "R2027043",
+        "R2031083",
+        "R2031059-1"
     ],
     "Cisco": [
         "ASIC-DFT-Technical-Lead_2012466",
@@ -72220,7 +72229,9 @@
         "ASIC-Engineering-Technical-Leader_2034851",
         "Business-Operations-Manager_2034310",
         "Senior-Program-Manager--Hardware-Engineering----Budget-Planning---Resource-Lead_2034477",
-        "Hardware-ASIC-Packaging-SI-PI-Simulation-and-Design-Lead--Remote-_2029220"
+        "Hardware-ASIC-Packaging-SI-PI-Simulation-and-Design-Lead--Remote-_2029220",
+        "Software-Engineer_2034829",
+        "MBIST-DFT-Design-and-Verification-Engineer_2034844"
     ],
     "Intel": [
         "R0283052",
@@ -81491,7 +81502,9 @@
         "R0000484055",
         "R0000482716",
         "R0000482694",
-        "R0000482743-1"
+        "R0000482743-1",
+        "R0000482734",
+        "R0000482750"
     ],
     "Zoom": [
         "R18188-1",
@@ -83900,7 +83913,12 @@
         "Managed-Services-Consultant---Lead_113685-JOB",
         "Legal-Counsel---Procurement--Contract-_113684-JOB",
         "Strategic-Account-Executive_113648-JOB",
-        "Large-Enterprise-Account-Executive_113661-JOB"
+        "Large-Enterprise-Account-Executive_113661-JOB",
+        "Deal-Operations-Analyst--Americas_113698-JOB",
+        "Large-Enterprise-Account-Executive_113681-JOB",
+        "Senior-Vice-President-Product-Management--Sprinklr-Social---Marketing_113702-JOB",
+        "Large-Enterprise-Account-Executive--Southeast-Asia_113676-JOB",
+        "Sr-Talent-Acquisition-Partner---Campus_113703-JOB"
     ],
     "Morgan Stanley": [],
     "HSBC": [],
