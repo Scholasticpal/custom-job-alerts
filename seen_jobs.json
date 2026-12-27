@@ -15500,7 +15500,10 @@
         "8506276",
         "8506270",
         "8507392",
-        "8506278"
+        "8506278",
+        "8501848",
+        "8507034",
+        "8507148"
     ],
     "Agoda": [
         "7533345",
@@ -39247,7 +39250,8 @@
         "VP-Principal--Institutional-Client-Solutions--ICS----Product-Specialist--Infrastructure--London_46873",
         "Blackstone-Credit---Insurance--BXCI----Analyst_46895",
         "Blackstone-Infrastructure-Partners---Institutional-Client-Solutions--ICS----Product-Specialist---Analyst_47011-1",
-        "Blackstone-Credit---Insurance---Chief-Investment-Office--Portfolio-Management--Associate_47010"
+        "Blackstone-Credit---Insurance---Chief-Investment-Office--Portfolio-Management--Associate_47010",
+        "BXMA---Multi-Strategy-Investing---Structured-Capital_47015"
     ],
     "Capital Group": [
         "R6549",
@@ -40139,7 +40143,9 @@
         "Network-Operations-Engineer-III_35146-1",
         "Market-Surveillance-Analyst---NY--Hybrid-_35129",
         "Post-Trade-Services---Risk-Associate_35148",
-        "R-2027_35165"
+        "R-2027_35165",
+        "Market-Reporter-Settlement-Analyst_35131",
+        "Sales-Associate---CD-S-Platform-Solutions_35157-1"
     ],
     "FactSet": [
         "R32107-1",
@@ -43435,7 +43441,8 @@
         "R-10408642",
         "R-10408061",
         "R-10409425",
-        "R-10409368"
+        "R-10409368",
+        "R-10407265"
     ],
     "Franklin Templeton": [
         "Investment-Risk-Performance---Senior-Consultant_867207",
@@ -46129,7 +46136,23 @@
         "R0138922",
         "R0139724",
         "R0139358",
-        "R0139578"
+        "R0139578",
+        "R0139750",
+        "R0139756",
+        "R0139746",
+        "R0139753",
+        "R0139754",
+        "R0138997-1",
+        "R0139834",
+        "R0139107",
+        "R0139693-1",
+        "R0139877",
+        "R0139876",
+        "R0139641-1",
+        "R0139796-1",
+        "R0139717-1",
+        "R0139935",
+        "R0139574"
     ],
     "PwC": [
         "IN-Senior-Associate-SAP-FICO-Enterprise-Apps-SAP-Advisory-Kolkata_720705WD-1",
@@ -84955,7 +84978,12 @@
         "4757373005",
         "4764342005",
         "4765385005",
-        "4766564005"
+        "4766564005",
+        "4767076005",
+        "4767072005",
+        "4767070005",
+        "4767074005",
+        "4767068005"
     ],
     "Cohere": [
         "013d4545-8343-40f1-9de5-9fdc0f0dd5bb",
